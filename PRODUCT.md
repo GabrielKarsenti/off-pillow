@@ -1,0 +1,2 @@
+# Off Pillow
+An iPhone 17 Pro wake routine for students reaching for Instagram or TikTok in the morning. A quick glance should answer how much shared time remains and what to do next. Write in plain language. Use one persistent backdrop through the two checks, a single primary action and native navigation. Support larger text, VoiceOver and reduced motion. Keep yesterday's journal details and photos off the dashboard. Describe Shortcuts time as an estimate. The private recap requires an explicit choice.

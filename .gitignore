@@ -1,0 +1,23 @@
+# macOS and Xcode
+.DS_Store
+xcuserdata/
+DerivedData/
+build/
+.build/
+
+# Signing material and signed builds
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.p8
+*.cer
+*.pem
+*.key
+*.ipa
+*.xcarchive
+
+# Signed shortcuts carry Apple ID details
+*.shortcut
+
+# Old Xcode project copies
+Brush [0-9]*.xcodeproj/
