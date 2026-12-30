@@ -102,3 +102,7 @@ From this directory, run the schedule, history and migration tests with
 The executable also accepts a path to an exported preferences plist as its first argument for read-only migration checks. It exercises 366 paired resets and relaunches, alarm pulse timing and WHOOP date checks, including checks one second before the reset. Run the UI tests from the BrushReminder scheme on a simulator. The tests use isolated defaults and journal files. Simulator-only previews require a UUID in `BRUSH_TEST_SUITE` and a Debug build. Camera verification needs a compatible physical iPhone.
 
 The simulator contracts test invokes the actual open and close action bodies for permitted switches. It also checks the pending task decision, cleanup after a canceled foreground request, pausing, cached totals before and after erasure, alarm schedule construction, suppression of duplicate reminders and the silent follow-up request. The separate reminder navigation test injects a pending response from Stats with another routine due. The tests do not create Shortcuts triggers or schedule a real alarm. Isolated step and barcode inputs exercise the route UI. Live camera inference, Motion & Fitness counts, real ringing, and OS-delivered events need separate iPhone checks. Test data and the sensor substitutes are excluded from the iPhone release.
+
+## License
+
+Off Pillow is under the [MIT license](LICENSE).
